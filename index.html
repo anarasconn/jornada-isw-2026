@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Jornada ISW 2026</title>
+</head>
+<body>
+  <header>
+    <img src="img/ues-logo.jpg" alt="Logo UES" width="120">
+    <h1>Jornada de Ingeniero en Software 2026</h1>
+    <p><time datetime="2026-04-27">Lunes 27 de abril de 2026</time></p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="programa.html">Programa</a></li>
+        <li><a href="#registro">Registro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Agenda rápida</h2>
+      <ul>
+        <li>11:00 - Conferencia 1</li>
+        <li>12:00 - Conferencia 2</li>
+        <li>13:00 - Entrega de reconocimientos</li>
+        <li>13:30 - Conferencia 3</li>
+        <li>14:30 - Evento cultural</li>
+      </ul>
+    </section>
+
+    <section id="registro">
+      <h2>Registro</h2>
+      <form>
+        <label for="nombre">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="correo">Correo institucional UES:</label><br>
+        <input type="email" id="correo" name="correo"
+               pattern="([0-9]{8}|[0-9]{11})@ues\.mx" required><br><br>
+
+        <label for="tipo">Tipo de asistencia ISW:</label><br>
+        <select id="tipo" name="tipo" required>
+          <option value="alumno">Alumno (Ing. en Software)</option>
+          <option value="docente">Docente (Ing. en Software)</option>
+        </select><br><br>
+
+        <p>Evento principal:</p>
+        <input type="radio" id="conf1" name="evento" value="conf1" required>
+        <label for="conf1">Conferencia 1</label><br>
+        <input type="radio" id="conf2" name="evento" value="conf2">
+        <label for="conf2">Conferencia 2</label><br>
+        <input type="radio" id="conf3" name="evento" value="conf3">
+        <label for="conf3">Conferencia 3</label><br><br>
+
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4"></textarea><br><br>
+
+        <button type="submit">Enviar registro</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© UES Hermosillo - Jornada ISW 2026</p>
+    <img src="img/foto-propia.jpg" alt="Foto propia" width="120">
+  </footer>
+</body>
+</html>
